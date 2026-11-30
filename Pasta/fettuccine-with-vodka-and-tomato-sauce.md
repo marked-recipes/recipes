@@ -16,13 +16,11 @@ credit: 365 Ways to Cook Pasta
 - [ ] ½ cup chopped onion
 - [ ] 1 garlic clove, finely chopped
 - [ ] Salt
-- [ ] 1 can (28 ounces) plum
-- [ ] 12 ounces fresh or 8 ounces tomatoes with juices
-- [ ] dried fettuccine
+- [ ] 1 can (28 ounces) plum tomatoes with juices
+- [ ] 12 ounces fresh or 8 ounces dried fettuccine
 - [ ] ½ cup vodka
-- [ ] 2 tablespoons chopped
-- [ ] ½ tablespoon crushed dried parsley
-- [ ] red pepper, or to taste
+- [ ] 2 tablespoons chopped parsley
+- [ ] ½ tablespoon crushed dried red pepper, or to taste
 
 ## Instructions
 - [ ] Heat oil in a medium skillet; add onion; sauté until tender but not browned, about 5 minutes; stir in garlic; sauté 1 minute. Add the tomatoes, vodka, and red pepper; simmer, stirring to break up tomatoes with the side of a spoon, until sauce is reduced and thickened, about 15 minutes. Stir in cream; simmer, stirring, until sauce is thickened slightly, about › minutes. Season with salt.

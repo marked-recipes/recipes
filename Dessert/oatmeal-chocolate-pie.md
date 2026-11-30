@@ -23,5 +23,5 @@ tags:
 
 - [ ] Prepare all ingredCombine first seven ingredients as listed.
 - [ ] Blend well and pour into unbaked pie shell.
-- [ ] Bake at 300 for 45 minutes.
+- [ ] Bake at 350 for 45 minutes.
 

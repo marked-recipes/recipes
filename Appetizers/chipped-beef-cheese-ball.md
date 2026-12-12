@@ -5,16 +5,17 @@ tags:
     - cheese-ball
     - party-food
 prep_time: 15 mins
+credit: Ken Rhinehardt
 ---
 
-# Chipped Beef Cheese Ball
+# Daddy's Cheese Ball
 
 ## Ingredients
 
 - [ ] 2 packages (8 oz each) cream cheese, softened to room temperature
 - [ ] 1 medium onion
 - [ ] 1 1/2 tsp Worcestershire sauce
-- [ ] 1 1/2 tsp Ac'cent flavor enhancer (MSG)
+- [ ] 1 1/2 tsp Accent flavor enhancer (MSG)
 - [ ] 1 small jar (3 oz) chipped beef
 - [ ] Chopped pecans, for rolling
 

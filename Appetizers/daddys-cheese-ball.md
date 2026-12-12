@@ -21,5 +21,6 @@ credit: Ken Rhinehardt
 
 - [ ] Finely chop the onion and chipped beef in a food processor.
 - [ ] Ensure the cream cheese is softened to room temperature.
-- [ ] Combine the cream cheese, chopped onion, chipped beef, Worcestershire sauce, and Ac'cent flavor enhancer, mixing and rolling all together into a ball.
+- [ ] Combine the cream cheese, chopped onion, chipped beef, Worcestershire sauce, and Accent flavor enhancer, mixing and rolling all together into a ball.
+- [ ] Cover with platic wrap and chill until firm.
 - [ ] Roll the outside of the cheese ball in chopped pecans to coat.

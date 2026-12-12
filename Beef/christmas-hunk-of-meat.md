@@ -10,7 +10,7 @@ credit: Adapted from a printed *Prime Rib Herb Paste Recipe* sheet with handwrit
 ## Ingredients
 
 ### Prime Rib Roast & Prep
-- [ ] Prime rib roast (allow about 2 hours for the roast; leave meat out for 3 hours before roasting to bring to room temperature)
+- [ ] 5 lb Prime rib roast (allow about 2 hours for the roast (adjust for weight); leave meat out for 3 hours before roasting to bring to room temperature)
 - [ ] Oven thermometer
 
 ### Herb Paste

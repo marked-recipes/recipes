@@ -1,6 +1,9 @@
 ---
 title: Chipped Beef Cheese Ball
-tags: [appetizer, cheese-ball, party-food]
+tags:
+    - appetizer
+    - cheese-ball
+    - party-food
 prep_time: 15 mins
 ---
 

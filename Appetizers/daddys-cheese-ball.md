@@ -1,5 +1,5 @@
 ---
-title: Chipped Beef Cheese Ball
+title: Daddy's Cheese Ball
 tags:
     - appetizer
     - cheese-ball
@@ -7,8 +7,6 @@ tags:
 prep_time: 15 mins
 credit: Ken Rhinehardt
 ---
-
-# Daddy's Cheese Ball
 
 ## Ingredients
 

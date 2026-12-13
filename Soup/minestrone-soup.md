@@ -1,5 +1,5 @@
 ---
-title: Lentil Soup
+title: Minestrone Soup
 prep_time: 15
 cook_time: 30
 servings: 4

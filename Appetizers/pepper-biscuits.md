@@ -12,10 +12,10 @@ credit: Dawn Taffurelli
 
 ## Ingredients
 
-- [ ] 5 cups flouer
+- [ ] 5 cups flour
 - [ ] 2 tsp baking powder
 - [ ] 3 tsp salt
-- [ ] 2 tsp salt (Dawn uses 1/2 cup; doesn't measure: 2 handfuls and a bit)
+- [ ] 2 tsp fennel (Dawn uses 1/2 cup; doesn't measure: 2 handfuls and a bit)
 - [ ] coarse ground black pepper to taste
 - [ ] 1 1/2 cup cold water
 - [ ] 1 cup vegetable oil

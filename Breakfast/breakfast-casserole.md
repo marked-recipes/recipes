@@ -5,7 +5,8 @@ tags:
   - [ ] breakfast
   - [ ] casserole
   - [ ] make-ahead
-prep_time: 15 min
+prep_time: 15
+cook_time: 40
 rest_time: Overnight
 cook_temp: 350°F
 ---
@@ -28,4 +29,4 @@ cook_temp: 350°F
 - [ ] Beat the eggs, milk, cubed bread, salt, pepper, and a dash of mustard together.
 - [ ] Add the cooled sausage and cheddar cheese to the mixture.
 - [ ] Refrigerate overnight.
-- [ ] Bake in a greased dish, uncovered, at 350°F for [X] minutes.
+- [ ] Bake in a greased dish, uncovered, at 350°F for 40-45 minutes.
